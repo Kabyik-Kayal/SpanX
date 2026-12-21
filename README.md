@@ -5,7 +5,7 @@ attention using four cognitive tasks adapted from established psychology paradig
 You run a ~6-minute battery, get a percentile profile, and can share or download
 your results.
 
-**Live:** https://www.kabyik.dev/SpanX/
+**Live:** https://www.kabyik.in/SpanX/
 
 > Results are for educational and self-tracking purposes only and do **not**
 > constitute a clinical diagnosis.
@@ -129,4 +129,4 @@ substitute for professional assessment.
 
 ## License
 
-See the repository for license details. Built by [Kabyik Kayal](https://www.kabyik.dev/).
+See the repository for license details. Built by [Kabyik Kayal](https://www.kabyik.in/).
